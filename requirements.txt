@@ -1,0 +1,9 @@
+pandas
+numpy
+networkx
+scipy
+scikit-learn
+streamlit
+pydeck
+requests
+joblib
